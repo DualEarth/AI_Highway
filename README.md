@@ -70,8 +70,7 @@ This repository is intended for:
 
 If you use this code or analysis, please cite the associated manuscript:
 
-> Frame, J. M., Rapp, J., Olaseinde, A., & Jones, S. *AI Infrastructure Super Highway*.  
-> Submitted to **Technological Forecasting & Social Change**.
+> Frame, J. M., Rapp, J., Olaseinde, A., & Jones, S. *AI Infrastructure Super Highway*. https://doi.org/10.5281/zenodo.18626162
 
 ---
 
